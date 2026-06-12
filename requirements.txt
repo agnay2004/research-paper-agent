@@ -1,0 +1,6 @@
+arxiv
+requests
+schedule
+groq
+python-dotenv
+PyMuPDF
